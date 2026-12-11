@@ -11,6 +11,73 @@ Asset⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀|Year|Authors and License|Auth
 ├⠀ `Arrow.png` | 2022 | Someoneman [cc0] | https://github.com/Someoneman
 ├⠀ `Blow.png` | 2022 | Someoneman [cc0] | https://github.com/Someoneman
 └⠀ `Sword1.png` | 2022 | Someoneman [cc0] | https://github.com/Someoneman
+**📁 `BattleCharSet`**|  
+├⠀ `Armored Warror A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Armored Warror B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Chinese Man A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Chinese Man B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Chinese Woman A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Chinese Woman B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Bandit A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Bandit B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Elf A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Elf B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Fighter A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Fighter B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Hero A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Hero B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Mage A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Mage B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Monk A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Monk B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Ninja A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Ninja B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Pirate A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Pirate B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Warrior A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Female Warrior B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Bandit A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Bandit B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Elf A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Elf B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Fighter A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Fighter B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Hero A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Hero B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Mage A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Mage B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Monk A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Monk B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Ninja A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Ninja B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Pirate A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Pirate B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Warrior A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Male Warrior B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man1 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man1 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man2 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man2 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man3 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man3 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man4 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man4 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man5 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Man5 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Samurai A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Samurai B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Woman1 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Woman1 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Woman2 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Woman2 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Woman3 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Woman3 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Woman4 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Woman4 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Woman5 A.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Woman5 B.png` | 2025 | VictorSena [CC-BY] | https://vashmaker.blogspot.com/p/works.html
+├⠀ `Template A.png` | 2025 | VictorSena [CC0] | https://vashmaker.blogspot.com/p/works.html
+└⠀ `Template B.png` | 2025 | VictorSena [CC0] | https://vashmaker.blogspot.com/p/works.html
 **📁 `BattleWeapon`**|  
 └⠀ `Weapon.png` | 2010 | russidan (Alephman) [CC-BY] | None
 **📁 `CharSet`**|  
